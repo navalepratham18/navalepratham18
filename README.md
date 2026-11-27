@@ -40,8 +40,9 @@ I specialize in building intelligent data retrieval systems (RAG), scalable AI p
 
 <div align="center">
   <a href="https://leetcode.com/u/navaleprathamesh18/">
-    <img src="https://www.readmecodegen.com/api/leetcode-stats?username=navaleprathamesh18&theme=github_dark&reputation=false" alt="LeetCode Stats" /> <br>
-    <img src="https://leetcode-badge-showcase.vercel.app/api?username=navaleprathamesh18&theme=github-dark&border=border&animated=true" /> <br><br>
+    <img src="https://leetcard.jacoblin.cool/navaleprathamesh18?theme=chartreuse&font=Iceland&ext=heatmap" alt="LeetCode Stats" width="650" />
+    <br><br>
+    <img src="https://leetcode-badge-showcase.vercel.app/api?username=navaleprathamesh18&theme=github-dark&border=border&animated=true" alt="LeetCode Badges" width="350"/>
   </a>
 </div>
 
